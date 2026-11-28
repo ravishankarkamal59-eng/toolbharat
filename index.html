@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToolBharat - India's Utility Hub</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Poppins', sans-serif; background-color: #f8fafc; }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .tool-card {
+            transition: all 0.3s ease;
+        }
+        .tool-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(59, 130, 246, 0.3);
+            border-color: #3b82f6;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- 1. Header -->
+    <header class="glass-effect sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-600 flex items-center gap-2 tracking-tight">
+                <div class="bg-blue-600 text-white p-1.5 rounded-lg text-lg">🛠️</div> ToolBharat
+            </div>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium text-gray-600">
+                <a href="#" class="hover:text-blue-600 transition">Home</a>
+                <a href="#" class="hover:text-blue-600 transition">Finance</a>
+                <a href="#" class="hover:text-blue-600 transition">Health</a>
+                <a href="#" class="hover:text-blue-600 transition">Text Tools</a>
+            </nav>
+            <div class="md:hidden text-gray-600 text-2xl cursor-pointer">☰</div>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section class="relative bg-gradient-to-br from-blue-700 via-blue-600 to-indigo-800 text-white pt-20 pb-24 px-4 text-center overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-10">
+            <div class="absolute rounded-full bg-white w-96 h-96 -top-20 -left-20 blur-3xl"></div>
+            <div class="absolute rounded-full bg-white w-96 h-96 top-20 right-10 blur-3xl"></div>
+        </div>
+        <div class="relative max-w-3xl mx-auto z-10">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 leading-tight">आपकी हर ज़रूरत का टूल,<br><span class="text-yellow-300">बिल्कुल फ्री।</span></h1>
+            <p class="text-blue-100 mb-10 text-lg md:text-xl font-light">EMI, GST, Percentage, Health और भी बहुत कुछ। एक ही जगह पर।</p>
+            <div class="relative max-w-2xl mx-auto group">
+                <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+                    <span class="text-gray-400 text-xl">🔍</span>
+                </div>
+                <input type="text" placeholder="कौन सा टूल खोज रहे हैं?" class="w-full pl-12 pr-32 py-4 rounded-full text-gray-800 focus:outline-none focus:ring-4 focus:ring-blue-400/50 shadow-2xl text-lg">
+                <button class="absolute right-2 top-2 bg-blue-600 text-white px-6 py-2 rounded-full font-medium hover:bg-blue-700 transition shadow-md">खोजें</button>
+            </div>
+            <div class="mt-4 flex flex-wrap justify-center gap-2 text-sm text-blue-200">
+                <span>Popular:</span>
+                <a href="#" class="hover:text-white underline decoration-blue-400">EMI</a>,
+                <a href="#" class="hover:text-white underline decoration-blue-400">GST</a>,
+                <a href="#" class="hover:text-white underline decoration-blue-400">BMI</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Categories Grid -->
+    <section class="max-w-6xl mx-auto px-4 py-16 -mt-8 relative z-20">
+        <h2 class="text-2xl font-bold mb-8 text-gray-800 flex items-center gap-2">
+            <span class="bg-blue-100 text-blue-600 p-2 rounded-lg">📁</span> कैटेगरीज़
+        </h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+            <div class="tool-card bg-white p-6 rounded-2xl shadow-sm border border-gray-100 cursor-pointer text-center relative overflow-hidden">
+                <div class="absolute top-0 right-0 bg-blue-50 w-16 h-16 rounded-bl-full -z-10"></div>
+                <div class="text-5xl mb-4 drop-shadow-sm">💰</div>
+                <h3 class="font-bold text-lg text-gray-800">Finance</h3>
+                <p class="text-sm text-gray-500 mt-1">EMI, GST, SIP, Tax</p>
+            </div>
+            <div class="tool-card bg-white p-6 rounded-2xl shadow-sm border border-gray-100 cursor-pointer text-center relative overflow-hidden">
+                <div class="absolute top-0 right-0 bg-green-50 w-16 h-16 rounded-bl-full -z-10"></div>
+                <div class="text-5xl mb-4 drop-shadow-sm">🎓</div>
+                <h3 class="font-bold text-lg text-gray-800">Education</h3>
+                <p class="text-sm text-gray-500 mt-1">Percentage, Age</p>
+            </div>
+            <div class="tool-card bg-white p-6 rounded-2xl shadow-sm border border-gray-100 cursor-pointer text-center relative overflow-hidden">
+                <div class="absolute top-0 right-0 bg-red-50 w-16 h-16 rounded-bl-full -z-10"></div>
+                <div class="text-5xl mb-4 drop-shadow-sm">🩺</div>
+                <h3 class="font-bold text-lg text-gray-800">Health</h3>
+                <p class="text-sm text-gray-500 mt-1">BMI Calculator</p>
+            </div>
+            <div class="tool-card bg-white p-6 rounded-2xl shadow-sm border border-gray-100 cursor-pointer text-center relative overflow-hidden">
+                <div class="absolute top-0 right-0 bg-purple-50 w-16 h-16 rounded-bl-full -z-10"></div>
+                <div class="text-5xl mb-4 drop-shadow-sm">🔤</div>
+                <h3 class="font-bold text-lg text-gray-800">Text Tools</h3>
+                <p class="text-sm text-gray-500 mt-1">Word Counter</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Percentage Calculator Tool -->
+    <section class="max-w-4xl mx-auto px-4 pb-8 relative z-20">
+        <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-6 md:p-10">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">
+                <span class="bg-blue-100 p-2 rounded-lg text-blue-600 text-2xl">📊</span> Percentage Calculator
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-end">
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-2">What is</label>
+                    <div class="relative">
+                        <input type="number" id="percentInput" placeholder="20" class="w-full pl-4 pr-10 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition text-lg">
+                        <span class="absolute right-4 top-3 text-gray-500 text-lg font-bold">%</span>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-2">of Number</label>
+                    <input type="number" id="numberInput" placeholder="500" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition text-lg">
+                </div>
+            </div>
+            <button onclick="calculatePercentage()" class="mt-6 w-full md:w-auto bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-10 rounded-lg transition shadow-md text-lg">Calculate</button>
+            <div id="resultBox" class="mt-6 p-5 bg-blue-50 border border-blue-100 rounded-xl hidden transition-all">
+                <p class="text-gray-600 font-medium">Answer:</p>
+                <p class="text-4xl font-bold text-blue-700 mt-1"><span id="resultText">0</span></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. EMI Calculator Tool -->
+    <section class="max-w-4xl mx-auto px-4 pb-8 relative z-20">
+        <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-6 md:p-10">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">
+                <span class="bg-green-100 p-2 rounded-lg text-green-600 text-2xl">🏦</span> EMI Calculator
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-2">Loan Amount (₹)</label>
+                    <input type="number" id="loanAmount" placeholder="100000" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-green-500 outline-none transition text-lg">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-2">Interest Rate (%)</label>
+                    <input type="number" id="interestRate" placeholder="10" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-green-500 outline-none transition text-lg">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-2">Tenure (Years)</label>
+                    <input type="number" id="loanTenure" placeholder="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-green-500 outline-none transition text-lg">
+                </div>
+            </div>
+            <button onclick="calculateEMI()" class="mt-6 w-full md:w-auto bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-10 rounded-lg transition shadow-md text-lg">Calculate EMI</button>
+            <div id="emiResultBox" class="mt-6 p-5 bg-green-50 border border-green-100 rounded-xl hidden transition-all">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div><p class="text-sm text-gray-600">Monthly EMI</p><p class="text-2xl font-bold text-green-700">₹ <span id="emiMonthly">0</span></p></div>
+                    <div><p class="text-sm text-gray-600">Total Interest</p><p class="text-2xl font-bold text-gray-700">₹ <span id="emiInterest">0</span></p></div>
+                    <div><p class="text-sm text-gray-600">Total Amount</p><p class="text-2xl font-bold text-gray-700">₹ <span id="emiTotal">0</span></p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. GST Calculator Tool -->
+    <section class="max-w-4xl mx-auto px-4 pb-8 relative z-20">
+        <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-6 md:p-10">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">
+                <span class="bg-orange-100 p-2 rounded-lg text-orange-600 text-2xl">🧾</span> GST Calculator
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-end">
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-2">Amount (₹)</label>
+                    <input type="number" id="gstAmount" placeholder="1000" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-orange-500 outline-none transition text-lg">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-2">GST Rate (%)</label>
+                    <select id="gstRate" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-orange-500 outline-none transition text-lg bg-white">
+                        <option value="5">5%</option><option value="12">12%</option><option value="18" selected>18%</option><option value="28">28%</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-2">Type</label>
+                    <select id="gstType" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-orange-500 outline-none transition text-lg bg-white">
+                        <option value="exclusive">Exclusive (GST Add)</option><option value="inclusive">Inclusive (GST Remove)</option>
+                    </select>
+                </div>
+            </div>
+            <button onclick="calculateGST()" class="mt-6 w-full md:w-auto bg-orange-500 hover:bg-orange-600 text-white font-semibold py-3 px-10 rounded-lg transition shadow-md text-lg">Calculate GST</button>
+            <div id="gstResultBox" class="mt-6 p-5 bg-orange-50 border border-orange-100 rounded-xl hidden transition-all">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div><p class="text-sm text-gray-600">Base Amount</p><p class="text-xl font-bold text-gray-800">₹ <span id="gstBase">0</span></p></div>
+                    <div><p class="text-sm text-gray-600">GST Amount</p><p class="text-xl font-bold text-orange-600">₹ <span id="gstTax">0</span></p></div>
+                    <div><p class="text-sm text-gray-600">Total Amount</p><p class="text-xl font-bold text-gray-800">₹ <span id="gstTotal">0</span></p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. SIP Calculator Tool -->
+    <section class="max-w-4xl mx-auto px-4 pb-8 relative z-20">
+        <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-6 md:p-10">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">
+                <span class="bg-teal-100 p-2 rounded-lg text-teal-600 text-2xl">📈</span> SIP Calculator
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-2">Monthly Investment (₹)</label>
+                    <input type="number" id="sipAmount" placeholder="5000" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-teal-500 outline-none transition text-lg">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-2">Expected Return (%)</label>
+                    <input type="number" id="sipRate" placeholder="12" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-teal-500 outline-none transition text-lg">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-2">Time Period (Years)</label>
+                    <input type="number" id="sipYears" placeholder="10" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-teal-500 outline-none transition text-lg">
+                </div>
+            </div>
+            <button onclick="calculateSIP()" class="mt-6 w-full md:w-auto bg-teal-600 hover:bg-teal-700 text-white font-semibold py-3 px-10 rounded-lg transition shadow-md text-lg">Calculate SIP</button>
+            <div id="sipResultBox" class="mt-6 p-5 bg-teal-50 border border-teal-100 rounded-xl hidden transition-all">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div><p class="text-sm text-gray-600">Invested Amount</p><p class="text-xl font-bold text-gray-800">₹ <span id="sipInvested">0</span></p></div>
+                    <div><p class="text-sm text-gray-600">Est. Returns</p><p class="text-xl font-bold text-teal-600">₹ <span id="sipReturns">0</span></p></div>
+                    <div><p class="text-sm text-gray-600">Total Value</p><p class="text-xl font-bold text-gray-800">₹ <span id="sipTotal">0</span></p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Age Calculator Tool -->
+    <section class="max-w-4xl mx-auto px-4 pb-8 relative z-20">
+        <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-6 md:p-10">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">
+                <span class="bg-pink-100 p-2 rounded-lg text-pink-600 text-2xl">🎂</span> Age Calculator
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-end">
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-2">Date of Birth</label>
+                    <input type="date" id="dobInput" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-pink-500 focus:border-pink-500 outline-none transition text-lg bg-white">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-2">Calculate As On (Today)</label>
+                    <input type="date" id="currentDate" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-pink-500 focus:border-pink-500 outline-none transition text-lg bg-white">
+                </div>
+            </div>
+            <button onclick="calculateAge()" class="mt-6 w-full md:w-auto bg-pink-600 hover:bg-pink-700 text-white font-semibold py-3 px-10 rounded-lg transition shadow-md text-lg">Calculate Age</button>
+            <div id="ageResultBox" class="mt-6 p-5 bg-pink-50 border border-pink-100 rounded-xl hidden transition-all">
+                <p class="text-gray-600 font-medium mb-2">Your Exact Age is:</p>
+                <div class="flex flex-wrap gap-6">
+                    <div class="text-center"><span class="text-4xl font-bold text-pink-700" id="ageYears">0</span><p class="text-sm font-medium text-gray-600 mt-1">Years</p></div>
+                    <div class="text-center"><span class="text-4xl font-bold text-pink-700" id="ageMonths">0</span><p class="text-sm font-medium text-gray-600 mt-1">Months</p></div>
+                    <div class="text-center"><span class="text-4xl font-bold text-pink-700" id="ageDays">0</span><p class="text-sm font-medium text-gray-600 mt-1">Days</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Word Counter Tool -->
+    <section class="max-w-4xl mx-auto px-4 pb-8 relative z-20">
+        <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-6 md:p-10">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">
+                <span class="bg-purple-100 p-2 rounded-lg text-purple-600 text-2xl">📝</span> Word Counter
+            </h2>
+            <textarea id="textInput" rows="5" placeholder="Yahan apna text likhein..." class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-purple-500 outline-none transition text-lg" oninput="countText()"></textarea>
+            <div class="mt-6 grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-purple-50 p-4 rounded-xl text-center border border-purple-100"><p class="text-3xl font-bold text-purple-700" id="wordCount">0</p><p class="text-sm font-medium text-gray-600 mt-1">Words</p></div>
+                <div class="bg-purple-50 p-4 rounded-xl text-center border border-purple-100"><p class="text-3xl font-bold text-purple-700" id="charCount">0</p><p class="text-sm font-medium text-gray-600 mt-1">Chars</p></div>
+                <div class="bg-purple-50 p-4 rounded-xl text-center border border-purple-100"><p class="text-3xl font-bold text-purple-700" id="sentenceCount">0</p><p class="text-sm font-medium text-gray-600 mt-1">Sentences</p></div>
+                <div class="bg-purple-50 p-4 rounded-xl text-center border border-purple-100"><p class="text-3xl font-bold text-purple-700" id="readingTime">0</p><p class="text-sm font-medium text-gray-600 mt-1">Min Read</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Case Converter Tool -->
+    <section class="max-w-4xl mx-auto px-4 pb-8 relative z-20">
+        <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-6 md:p-10">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">
+                <span class="bg-indigo-100 p-2 rounded-lg text-indigo-600 text-2xl">🔠</span> Case Converter
+            </h2>
+            <textarea id="caseInput" rows="4" placeholder="Yahan text likhein..." class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition text-lg mb-4"></textarea>
+            <div class="flex flex-wrap gap-3">
+                <button onclick="convertCase('upper')" class="bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-2 px-5 rounded-lg transition shadow-sm">UPPERCASE</button>
+                <button onclick="convertCase('lower')" class="bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-2 px-5 rounded-lg transition shadow-sm">lowercase</button>
+                <button onclick="convertCase('capitalize')" class="bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-2 px-5 rounded-lg transition shadow-sm">Capitalize</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. NEW: BMI Calculator Tool -->
+    <section class="max-w-4xl mx-auto px-4 pb-8 relative z-20">
+        <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-6 md:p-10">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">
+                <span class="bg-rose-100 p-2 rounded-lg text-rose-600 text-2xl">🩺</span> BMI Calculator (Health)
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-2">Weight (kg)</label>
+                    <input type="number" id="bmiWeight" placeholder="70" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-rose-500 focus:border-rose-500 outline-none transition text-lg">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-2">Height (cm)</label>
+                    <input type="number" id="bmiHeight" placeholder="175" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-rose-500 focus:border-rose-500 outline-none transition text-lg">
+                </div>
+            </div>
+            <button onclick="calculateBMI()" class="mt-6 w-full md:w-auto bg-rose-600 hover:bg-rose-700 text-white font-semibold py-3 px-10 rounded-lg transition shadow-md text-lg">Calculate BMI</button>
+            <div id="bmiResultBox" class="mt-6 p-5 bg-rose-50 border border-rose-100 rounded-xl hidden transition-all">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                    <div>
+                        <p class="text-gray-600 font-medium">Your BMI Score:</p>
+                        <p class="text-4xl font-bold text-rose-700"><span id="bmiScore">0</span></p>
+                    </div>
+                    <div class="text-center md:text-right">
+                        <p class="text-gray-600 font-medium">Category:</p>
+                        <p class="text-2xl font-bold text-rose-600" id="bmiCategory">-</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. NEW: Date Difference Calculator Tool -->
+    <section class="max-w-4xl mx-auto px-4 pb-16 relative z-20">
+        <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-6 md:p-10">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">
+                <span class="bg-cyan-100 p-2 rounded-lg text-cyan-600 text-2xl">📅</span> Date Difference Calculator
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-end">
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-2">Start Date</label>
+                    <input type="date" id="date1" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 outline-none transition text-lg bg-white">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-2">End Date</label>
+                    <input type="date" id="date2" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 outline-none transition text-lg bg-white">
+                </div>
+            </div>
+            <button onclick="calculateDateDiff()" class="mt-6 w-full md:w-auto bg-cyan-600 hover:bg-cyan-700 text-white font-semibold py-3 px-10 rounded-lg transition shadow-md text-lg">Calculate Difference</button>
+            <div id="dateDiffResultBox" class="mt-6 p-5 bg-cyan-50 border border-cyan-100 rounded-xl hidden transition-all">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div>
+                        <p class="text-sm text-gray-600">Total Days</p>
+                        <p class="text-3xl font-bold text-cyan-700"><span id="diffDays">0</span> Days</p>
+                    </div>
+                    <div>
+                        <p class="text-sm text-gray-600">Total Months</p>
+                        <p class="text-xl font-bold text-gray-700"><span id="diffMonths">0</span> Months</p>
+                    </div>
+                    <div>
+                        <p class="text-sm text-gray-600">Total Years</p>
+                        <p class="text-xl font-bold text-gray-700"><span id="diffYears">0</span> Years</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-10 mt-10">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <div class="text-2xl font-bold text-white mb-2 flex justify-center md:justify-start items-center gap-2">
+                    <span class="text-blue-500">🛠️</span> ToolBharat
+                </div>
+                <p class="text-sm">© 2024 ToolBharat. All rights reserved.</p>
+            </div>
+            <div class="flex space-x-6 text-sm font-medium">
+                <a href="#" class="hover:text-white transition">About Us</a>
+                <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- All JavaScript -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById('currentDate').value = today;
+        });
+
+        // Percentage
+        function calculatePercentage() {
+            const percent = parseFloat(document.getElementById('percentInput').value);
+            const number = parseFloat(document.getElementById('numberInput').value);
+            if(isNaN(percent) || isNaN(number)) { alert("Kripya sahi number daalein!"); return; }
+            document.getElementById('resultText').innerText = ((percent / 100) * number);
+            document.getElementById('resultBox').classList.remove('hidden');
+        }
+
+        // EMI
+        function calculateEMI() {
+            const p = parseFloat(document.getElementById('loanAmount').value);
+            const rAnnual = parseFloat(document.getElementById('interestRate').value);
+            const nYears = parseFloat(document.getElementById('loanTenure').value);
+            if (isNaN(p) || isNaN(rAnnual) || isNaN(nYears) || p <= 0 || rAnnual <= 0 || nYears <= 0) { alert("Kripya sahi details daalein!"); return; }
+            const r = (rAnnual / 12) / 100; const n = nYears * 12;
+            const emi = (p * r * Math.pow((1 + r), n)) / (Math.pow((1 + r), n) - 1);
+            const totalAmount = emi * n; const totalInterest = totalAmount - p;
+            document.getElementById('emiMonthly').innerText = emi.toFixed(2);
+            document.getElementById('emiInterest').innerText = totalInterest.toFixed(2);
+            document.getElementById('emiTotal').innerText = totalAmount.toFixed(2);
+            document.getElementById('emiResultBox').classList.remove('hidden');
+        }
+
+        // GST
+        function calculateGST() {
+            const amount = parseFloat(document.getElementById('gstAmount').value);
+            const rate = parseFloat(document.getElementById('gstRate').value);
+            const type = document.getElementById('gstType').value;
+            if (isNaN(amount) || amount <= 0) { alert("Kripya sahi amount daalein!"); return; }
+            let base, tax, total;
+            if (type === 'exclusive') { base = amount; tax = (amount * rate) / 100; total = base + tax; } 
+            else { total = amount; base = amount / (1 + (rate / 100)); tax = total - base; }
+            document.getElementById('gstBase').innerText = base.toFixed(2);
+            document.getElementById('gstTax').innerText = tax.toFixed(2);
+            document.getElementById('gstTotal').innerText = total.toFixed(2);
+            document.getElementById('gstResultBox').classList.remove('hidden');
+        }
+
+        // SIP
+        function calculateSIP() {
+            const P = parseFloat(document.getElementById('sipAmount').value);
+            const rAnnual = parseFloat(document.getElementById('sipRate').value);
+            const years = parseFloat(document.getElementById('sipYears').value);
+            if (isNaN(P) || isNaN(rAnnual) || isNaN(years) || P <= 0 || rAnnual <= 0 || years <= 0) { alert("Kripya sahi details daalein!"); return; }
+            const i = (rAnnual / 12) / 100; const n = years * 12; 
+            const totalValue = P * ((Math.pow(1 + i, n) - 1) / i) * (1 + i);
+            const investedAmount = P * n; const estReturns = totalValue - investedAmount;
+            document.getElementById('sipInvested').innerText = investedAmount.toFixed(2);
+            document.getElementById('sipReturns').innerText = estReturns.toFixed(2);
+            document.getElementById('sipTotal').innerText = totalValue.toFixed(2);
+            document.getElementById('sipResultBox').classList.remove('hidden');
+        }
+
+        // Age
+        function calculateAge() {
+            const dobValue = document.getElementById('dobInput').value;
+            const currentDateValue = document.getElementById('currentDate').value;
+            if (!dobValue || !currentDateValue) { alert("Kripya Dono Dates Select Karein!"); return; }
+            const dob = new Date(dobValue); const currentDate = new Date(currentDateValue);
+            if (dob > currentDate) { alert("Janm Tithi aaj ki tarikh se badi nahi ho sakti!"); return; }
+            let years = currentDate.getFullYear() - dob.getFullYear();
+            let months = currentDate.getMonth() - dob.getMonth();
+            let days = currentDate.getDate() - dob.getDate();
+            if (days < 0) { months--; const prevMonth = new Date(currentDate.getFullYear(), currentDate.getMonth(), 0); days += prevMonth.getDate(); }
+            if (months < 0) { years--; months += 12; }
+            document.getElementById('ageYears').innerText = years;
+            document.getElementById('ageMonths').innerText = months;
+            document.getElementById('ageDays').innerText = days;
+            document.getElementById('ageResultBox').classList.remove('hidden');
+        }
+
+        // Word Counter
+        function countText() {
+            const text = document.getElementById('textInput').value;
+            const words = text.trim() ? text.trim().split(/\s+/).length : 0;
+            const chars = text.length;
+            const sentences = text.split(/[.!?]+/).filter(s => s.trim().length > 0).length;
+            const readingTime = Math.ceil(words / 200); 
+            document.getElementById('wordCount').innerText = words;
+            document.getElementById('charCount').innerText = chars;
+            document.getElementById('sentenceCount').innerText = sentences;
+            document.getElementById('readingTime').innerText = readingTime;
+        }
+
+        // Case Converter
+        function convertCase(type) {
+            let text = document.getElementById('caseInput').value;
+            if (type === 'upper') document.getElementById('caseInput').value = text.toUpperCase();
+            else if (type === 'lower') document.getElementById('caseInput').value = text.toLowerCase();
+            else if (type === 'capitalize') document.getElementById('caseInput').value = text.replace(/\b\w/g, char => char.toUpperCase());
+        }
+
+        // BMI Calculator
+        function calculateBMI() {
+            const weight = parseFloat(document.getElementById('bmiWeight').value);
+            const heightCm = parseFloat(document.getElementById('bmiHeight').value);
+
+            if (isNaN(weight) || isNaN(heightCm) || weight <= 0 || heightCm <= 0) {
+                alert("Kripya sahi Weight aur Height daalein!");
+                return;
+            }
+
+            const heightM = heightCm / 100;
+            const bmi = weight / (heightM * heightM);
+            
+            let category = "";
+            if (bmi < 18.5) category = "Underweight (Kam Vajan)";
+            else if (bmi >= 18.5 && bmi <= 24.9) category = "Normal (Swasth)";
+            else if (bmi >= 25 && bmi <= 29.9) category = "Overweight (Adhik Vajan)";
+            else category = "Obese (Motapa)";
+
+            document.getElementById('bmiScore').innerText = bmi.toFixed(1);
+            document.getElementById('bmiCategory').innerText = category;
+            document.getElementById('bmiResultBox').classList.remove('hidden');
+        }
+
+        // Date Difference Calculator
+        function calculateDateDiff() {
+            const d1 = document.getElementById('date1').value;
+            const d2 = document.getElementById('date2').value;
+
+            if (!d1 || !d2) {
+                alert("Kripya Dono Dates Select Karein!");
+                return;
+            }
+
+            const date1 = new Date(d1);
+            const date2 = new Date(d2);
+
+            // Difference in time (milliseconds)
+            const timeDiff = Math.abs(date2.getTime() - date1.getTime());
+            
+            // Total Days
+            const diffDays = Math.ceil(timeDiff / (1000 * 3600 * 24));
+            
+            // Approx Months and Years
+            const diffMonths = (date2.getFullYear() - date1.getFullYear()) * 12 + (date2.getMonth() - date1.getMonth());
+            const diffYears = (diffMonths / 12).toFixed(1);
+
+            document.getElementById('diffDays').innerText = diffDays;
+            document.getElementById('diffMonths').innerText = Math.abs(diffMonths);
+            document.getElementById('diffYears').innerText = Math.abs(diffYears);
+            document.getElementById('dateDiffResultBox').classList.remove('hidden');
+        }
+    </script>
+
+</body>
+</html>
