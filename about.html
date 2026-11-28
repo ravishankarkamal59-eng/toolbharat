@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - ToolBharat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Poppins', sans-serif; background-color: #f8fafc; }
+        .glass-effect { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255, 255, 255, 0.3); }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header -->
+    <header class="glass-effect sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-blue-600 flex items-center gap-2 tracking-tight">
+                <div class="bg-blue-600 text-white p-1.5 rounded-lg text-lg">🛠️</div> ToolBharat
+            </a>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium text-gray-600">
+                <a href="index.html" class="hover:text-blue-600 transition">Home</a>
+                <a href="about.html" class="text-blue-600 font-bold">About Us</a>
+            </nav>
+            <a href="index.html" class="md:hidden text-blue-600 font-medium text-sm border border-blue-600 px-3 py-1 rounded-md">Home</a>
+        </div>
+    </header>
+
+    <!-- Content -->
+    <main class="max-w-4xl mx-auto px-4 py-16">
+        <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-8 md:p-12">
+            <h1 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">About Us (हमारे बारे में)</h1>
+            
+            <div class="space-y-4 text-lg text-gray-600 leading-relaxed">
+                <p>Welcome to <strong>ToolBharat</strong>!</p>
+                <p>ToolBharat एक मुफ़्त ऑनलाइन यूटिलिटी वेबसाइट है, जिसे भारत के लोगों की रोज़मर्रा की ज़रूरतों को ध्यान में रखकर बनाया गया है। हमारा मकसद है कि लोगों को छोटे-छोटे कैलकुलेशन (जैसे EMI, GST, Percentage, उम्र) और अन्य टूल्स के लिए अलग-अलग ऐप्स या वेबसाइट्स पर न भटकना पड़े।</p>
+                
+                <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">हम क्या प्रदान करते हैं?</h2>
+                <ul class="list-disc pl-6 space-y-2">
+                    <li><strong>फाइनेंस टूल्स:</strong> EMI, GST, SIP और ब्याज की आसान गणना।</li>
+                    <li><strong>एजुकेशन टूल्स:</strong> परसेंटेज, CGPA और उम्र कैलकुलेटर।</li>
+                    <li><strong>हेल्थ टूल्स:</strong> BMI (बॉडी मास इंडेक्स) चेक करने के लिए।</li>
+                    <li><strong>टेक्स्ट और अन्य टूल्स:</strong> Word Counter, Case Converter आदि।</li>
+                </ul>
+
+                <h2 class="text-2xl font-bold text-gray-800 mt-8 mb-4">हमारा मिशन</h2>
+                <p>हमारा मिशन एक ऐसा प्लेटफॉर्म बनाना है जो हर भारतीय के स्मार्टफोन में मौजूद हो और जब भी उन्हें किसी कैलकुलेशन या टूल की ज़रूरत हो, वे सबसे पहले ToolBharat का नाम याद करें। हमारे सभी टूल्स पूरी तरह से मुफ़्त हैं और हमेशा रहेंगे।</p>
+
+                <p class="mt-8 p-4 bg-blue-50 border-l-4 border-blue-500 rounded text-blue-800 italic">
+                    "हमारा उद्देश्य तकनीक को आसान और सुलभ बनाना है, ताकि आप अपने काम को तेज़ी से और सटीक तरीके से पूरा कर सकें।"
+                </p>
+                
+                <p class="mt-8">अगर आपके कोई सुझाव या सवाल हैं, तो हमसे <a href="contact.html" class="text-blue-600 underline">Contact</a> पेज से जुड़ सकते हैं।</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-10 mt-10">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <div class="text-2xl font-bold text-white mb-2 flex justify-center md:justify-start items-center gap-2">
+                    <span class="text-blue-500">🛠️</span> ToolBharat
+                </div>
+                <p class="text-sm">© 2024 ToolBharat. All rights reserved.</p>
+            </div>
+            <div class="flex space-x-6 text-sm font-medium">
+                <a href="about.html" class="hover:text-white transition">About Us</a>
+                <a href="privacy.html" class="hover:text-white transition">Privacy Policy</a>
+                <a href="contact.html" class="hover:text-white transition">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
